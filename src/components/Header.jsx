@@ -1,0 +1,12 @@
+import './Header.css';
+
+function Header() {
+  return (
+    <header className="header">
+      <h1>Meu Site</h1>
+      <p>Bem-vindo ao meu site incrível feito com React!</p>
+    </header>
+  );
+}
+
+export default Header;
